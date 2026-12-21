@@ -7,3 +7,5 @@ The best ways are :
 - Code & Edit
 - Sleep
 - Repeat
+
+Thank You!
