@@ -10,3 +10,7 @@ The Best ways are :
 - Repeat
 
 Thank You!
+
+
+# Summary
+This is a nice repo
